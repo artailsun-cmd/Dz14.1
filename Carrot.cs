@@ -6,8 +6,8 @@ namespace Dz14._1
     {
         public Carrot(decimal basePrice) : base(basePrice) { }
 
-        public override decimal Price => BasePrice;
+        public override decimal price => basePrice;
 
-        public override string Name => "Carrot";
+        public override string name => "Carrot";
     }
 }

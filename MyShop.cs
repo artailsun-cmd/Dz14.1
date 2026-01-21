@@ -20,11 +20,11 @@ namespace Dz14._1
             foreach (var product in _products)
             {
                 Console.WriteLine(product.GetInfo());
-                totalPrice += product.Price;
+                totalPrice += product.price;
             }
 
            ;
-            Console.WriteLine($"ЗTotal price: {totalPrice} uah");
+            Console.WriteLine($"Total price: {totalPrice} uah");
         }
     }
 }

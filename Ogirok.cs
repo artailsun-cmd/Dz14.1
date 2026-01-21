@@ -8,11 +8,11 @@
         {
             Count = count;
         }
-        public override decimal Price => BasePrice * Count;
-        public override string Name => "Ogirok";
+        public override decimal price => basePrice * Count;
+        public override string name => "Ogirok";
         public override string GetInfo()
         {
-            return $"{Name} - Count: {Count} kg * {BasePrice} uah = {Price}  uah";
+            return $"{name} - Count: {Count} kg * {basePrice} uah = {price}  uah";
         }
     }
 }

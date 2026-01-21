@@ -2,19 +2,19 @@
 {
     public abstract class Product
     {
-        protected decimal BasePrice;
+        protected decimal basePrice;
 
         protected Product(decimal basePrice)
         {
-            BasePrice = basePrice;
+            basePrice = basePrice;
         }
-        public abstract decimal Price { get; }
+        public abstract decimal price { get; }
 
-        public abstract string Name { get; }
+        public abstract string name { get; }
 
         public virtual string GetInfo()
         {
-            return $"{Name} - Price: {Price} uah";
+            return $"{name} - Price: {price} uah";
         }
     }
 }
